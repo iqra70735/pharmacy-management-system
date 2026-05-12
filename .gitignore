@@ -1,0 +1,13 @@
+.vscode/
+target/
+*.class
+*.jar
+*.log
+.DS_Store
+pharmacy.db
+.classpath
+.project
+.settings/
+bin/
+.idea/
+*.iml
